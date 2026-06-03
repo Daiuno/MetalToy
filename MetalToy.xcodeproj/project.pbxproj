@@ -9,61 +9,127 @@
 /* Begin PBXBuildFile section */
 		02567091EAC005AC664FDF70 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C8E5AA204648A049BFCD01F /* SidebarView.swift */; };
 		02816140F0F0AE3B229AE023 /* LineDiff.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07A9DACC47B7976AD773529F /* LineDiff.swift */; };
+		0297A55D9B7E41F136E048FB /* MetalToyKit.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 46734A67769E8725C21C80F1 /* MetalToyKit.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		080C567388625C331F632D03 /* TabBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19ABF6729C741B799905BC19 /* TabBarView.swift */; };
+		086C4CB11E795403F778706A /* DemoShaders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E7C07979F427DE169AC4764 /* DemoShaders.swift */; };
 		0C271D25F6A688319302D622 /* MetalToyApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 885EDEB689A77723C08F01A4 /* MetalToyApp.swift */; };
 		0D32FCF8EC87D9B9EE53BEE4 /* CodeEditor.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD8D6CC0EBB81567248DE380 /* CodeEditor.swift */; };
 		0E2CDAB1DB952B8A1BEE7E12 /* DiffView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 57982A62DC2DD122FF2B9257 /* DiffView.swift */; };
+		0FA5E1A3E6569FFB000CC404 /* ImagePassRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E439E7C2004E8A32E5289C5 /* ImagePassRenderer.swift */; };
 		13B1E8F7C5AEC138513DA2A1 /* FileTreeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 069EA0A18C7F8C43B87EBE5D /* FileTreeView.swift */; };
-		45EFF1DE2FAE0F1C00BE59EB /* PassType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45EFF1DD2FAE0F1C00BE59EB /* PassType.swift */; };
+		2465615876862B8D1970C39D /* MetalToyKitTranspiler.h in Headers */ = {isa = PBXBuildFile; fileRef = B8D94966374466B0A1841515 /* MetalToyKitTranspiler.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		41C13490207C2F2E281FCE7B /* SPIRVTranslator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BDBFF4350433CD89EB788E /* SPIRVTranslator.swift */; };
 		4B84EEAB22504D8ECB501C37 /* LineNumberRuler.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4705898916AD8056A98A5BB /* LineNumberRuler.swift */; };
+		4DBA58C0E8B716D066A9FE8F /* SPIRVTranslator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14BDBFF4350433CD89EB788E /* SPIRVTranslator.swift */; };
+		55677852D80320F8B256BEEC /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 31CA3E96FAA79D031935B59A /* Assets.xcassets */; };
 		595BB80896ABFBD9B0C0D845 /* Resources in Resources */ = {isa = PBXBuildFile; fileRef = 533EAA84329388CE9BF73C40 /* Resources */; };
+		68284F26940E90BEF53D38C2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = E03C56DB74910A1243FA341C /* AppDelegate.swift */; };
+		73C13560EE81D23B1831AA23 /* Uniforms.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3774E4C3F970AB90715118D8 /* Uniforms.swift */; };
 		7726B9378AD708AE5C738FB3 /* ShaderDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E73DFDB1B9F12B42456D249 /* ShaderDocument.swift */; };
 		831ACB8760859D89FDB4C7BA /* HistoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F6F5E2812C9AC457C014FA /* HistoryListView.swift */; };
 		9A2C0FDC112988542B869A08 /* ShaderPreviewView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BCDB6CD26B9B21D5C76148E /* ShaderPreviewView.swift */; };
+		9FB81BCBBC362599F06390C8 /* PassType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1039EE287A2E4A2BABD64338 /* PassType.swift */; };
+		A0CDA9C351F1703CD1819530 /* ShaderTranspiler.mm in Sources */ = {isa = PBXBuildFile; fileRef = CB418DCFB6D8BD3DDF84CEC4 /* ShaderTranspiler.mm */; };
+		AC6EDC635B3781B83E865402 /* MetalToyKit.h in Headers */ = {isa = PBXBuildFile; fileRef = BB681A9BA16A3E00B1E34494 /* MetalToyKit.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		AD4E96FCCF2F5E754D3BD526 /* EditorPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = A27A0B3426C540A93032566D /* EditorPane.swift */; };
 		B29810F0871B9D5163519BF2 /* ShaderRenderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 818F831202C9CE3EDADBD2F8 /* ShaderRenderer.swift */; };
 		B7D47B0B8099CCC3D6B58D89 /* Uniforms.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3774E4C3F970AB90715118D8 /* Uniforms.swift */; };
-		MT0000010000000000000001 /* SPIRVTranslator.swift in Sources */ = {isa = PBXBuildFile; fileRef = MT0000020000000000000002 /* SPIRVTranslator.swift */; };
-		MT0000010000000000000003 /* ShaderTranspiler.mm in Sources */ = {isa = PBXBuildFile; fileRef = MT0000020000000000000004 /* ShaderTranspiler.mm */; };
 		BF488CDF3CB1731B04AC49FE /* GLSLSyntaxHighlighter.swift in Sources */ = {isa = PBXBuildFile; fileRef = F101040E036A142319A4D2B8 /* GLSLSyntaxHighlighter.swift */; };
+		CA8AAA5DB9A0A7D57DFD7A62 /* MetalToyView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28B819BF2D0A6A0DF8E77B0F /* MetalToyView.swift */; };
+		CD41EDEDCC045A8CE2A38AAB /* MetalToyKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 46734A67769E8725C21C80F1 /* MetalToyKit.framework */; };
 		D2CBA72404120592FE402A8C /* PreviewPane.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9483D0EEAF5646441FA6108D /* PreviewPane.swift */; };
+		DAC7DECCA344A56FA96D3B09 /* ShaderTranspiler.mm in Sources */ = {isa = PBXBuildFile; fileRef = CB418DCFB6D8BD3DDF84CEC4 /* ShaderTranspiler.mm */; };
+		DF3308390AE49FFDE09B381B /* ShaderTranspiler.h in Headers */ = {isa = PBXBuildFile; fileRef = F6FEB18457CE669799FEEA14 /* ShaderTranspiler.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		F29BA4BF66DD5214C7BD2994 /* Workspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = B18A4166DF0AD7E8EDF701D3 /* Workspace.swift */; };
 		F63F7728F5813D32853ADF03 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B103611CF528E1B70484A819 /* ContentView.swift */; };
+		F93A184B937FBFB439AB1369 /* MetalToyViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 19D84D1A83B50AE1A2B3293D /* MetalToyViewController.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		11C3C2942DF013D19DF99BBB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C02A6F136FA642F8632DC786 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BA4F5F0FE1F73305983AE71D;
+			remoteInfo = MetalToyKit;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		185F8C4585A7EAF81414A8E2 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				0297A55D9B7E41F136E048FB /* MetalToyKit.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		03F6F5E2812C9AC457C014FA /* HistoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryListView.swift; sourceTree = "<group>"; };
 		069EA0A18C7F8C43B87EBE5D /* FileTreeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileTreeView.swift; sourceTree = "<group>"; };
 		07A9DACC47B7976AD773529F /* LineDiff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineDiff.swift; sourceTree = "<group>"; };
-		MT0000020000000000000002 /* SPIRVTranslator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SPIRVTranslator.swift; sourceTree = "<group>"; };
-		MT0000020000000000000004 /* ShaderTranspiler.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = ShaderTranspiler.mm; sourceTree = "<group>"; };
-		MT0000020000000000000005 /* ShaderTranspiler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ShaderTranspiler.h; sourceTree = "<group>"; };
-		MT0000020000000000000006 /* MetalToy-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "MetalToy-Bridging-Header.h"; sourceTree = "<group>"; };
+		1039EE287A2E4A2BABD64338 /* PassType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassType.swift; sourceTree = "<group>"; };
+		14BDBFF4350433CD89EB788E /* SPIRVTranslator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SPIRVTranslator.swift; sourceTree = "<group>"; };
 		19ABF6729C741B799905BC19 /* TabBarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabBarView.swift; sourceTree = "<group>"; };
+		19D84D1A83B50AE1A2B3293D /* MetalToyViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalToyViewController.swift; sourceTree = "<group>"; };
 		1BCDB6CD26B9B21D5C76148E /* ShaderPreviewView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShaderPreviewView.swift; sourceTree = "<group>"; };
+		28B819BF2D0A6A0DF8E77B0F /* MetalToyView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalToyView.swift; sourceTree = "<group>"; };
+		31CA3E96FAA79D031935B59A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3774E4C3F970AB90715118D8 /* Uniforms.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Uniforms.swift; sourceTree = "<group>"; };
 		41DB3166CA83B6D19E9DB062 /* MetalToy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MetalToy.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		45EFF1DD2FAE0F1C00BE59EB /* PassType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PassType.swift; sourceTree = "<group>"; };
+		46734A67769E8725C21C80F1 /* MetalToyKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = MetalToyKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		533EAA84329388CE9BF73C40 /* Resources */ = {isa = PBXFileReference; lastKnownFileType = folder; name = Resources; path = MetalToy/Resources; sourceTree = SOURCE_ROOT; };
 		57982A62DC2DD122FF2B9257 /* DiffView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiffView.swift; sourceTree = "<group>"; };
+		5E7C07979F427DE169AC4764 /* DemoShaders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoShaders.swift; sourceTree = "<group>"; };
+		62D90DC15BDD118C065DE11C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		6C8E5AA204648A049BFCD01F /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		6E439E7C2004E8A32E5289C5 /* ImagePassRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePassRenderer.swift; sourceTree = "<group>"; };
 		7E73DFDB1B9F12B42456D249 /* ShaderDocument.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShaderDocument.swift; sourceTree = "<group>"; };
 		818F831202C9CE3EDADBD2F8 /* ShaderRenderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShaderRenderer.swift; sourceTree = "<group>"; };
+		876734D8DA3807AEB93D8FAF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		885EDEB689A77723C08F01A4 /* MetalToyApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MetalToyApp.swift; sourceTree = "<group>"; };
 		9483D0EEAF5646441FA6108D /* PreviewPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PreviewPane.swift; sourceTree = "<group>"; };
+		9A026842E1D110D4CB867F0E /* MetalToyMobile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MetalToyMobile.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0E449A8E72B567AE7383072 /* find_cmake.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = find_cmake.sh; sourceTree = "<group>"; };
 		A27A0B3426C540A93032566D /* EditorPane.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditorPane.swift; sourceTree = "<group>"; };
 		A4705898916AD8056A98A5BB /* LineNumberRuler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LineNumberRuler.swift; sourceTree = "<group>"; };
 		AD8D6CC0EBB81567248DE380 /* CodeEditor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CodeEditor.swift; sourceTree = "<group>"; };
 		B103611CF528E1B70484A819 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		B18A4166DF0AD7E8EDF701D3 /* Workspace.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Workspace.swift; sourceTree = "<group>"; };
+		B8D94966374466B0A1841515 /* MetalToyKitTranspiler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MetalToyKitTranspiler.h; sourceTree = "<group>"; };
+		BB681A9BA16A3E00B1E34494 /* MetalToyKit.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MetalToyKit.h; sourceTree = "<group>"; };
+		CB418DCFB6D8BD3DDF84CEC4 /* ShaderTranspiler.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; path = ShaderTranspiler.mm; sourceTree = "<group>"; };
+		E03C56DB74910A1243FA341C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		E1C3AE05D2367014257906A9 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
 		F101040E036A142319A4D2B8 /* GLSLSyntaxHighlighter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GLSLSyntaxHighlighter.swift; sourceTree = "<group>"; };
+		F6FEB18457CE669799FEEA14 /* ShaderTranspiler.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ShaderTranspiler.h; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A51395F3C305BB73EC03200A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CD41EDEDCC045A8CE2A38AAB /* MetalToyKit.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
 		039C2BB51230B8C3CE965D4B = {
 			isa = PBXGroup;
 			children = (
+				8F79C58275E6E8FF9306AE19 /* BuildSupport */,
+				79A2375C460D3D6B7E00E375 /* Frameworks */,
 				C4551BC2A9311ACA33815C9C /* MetalToy */,
+				5B36B5C65227C05506619BF9 /* MetalToyKit */,
+				8743D4A45F7FE90843C0F292 /* MetalToyMobile */,
 				8A38A4FD034C7EDA4176C026 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -71,9 +137,9 @@
 		181A6D0F650587600A0A2333 /* Models */ = {
 			isa = PBXGroup;
 			children = (
+				1039EE287A2E4A2BABD64338 /* PassType.swift */,
 				7E73DFDB1B9F12B42456D249 /* ShaderDocument.swift */,
 				B18A4166DF0AD7E8EDF701D3 /* Workspace.swift */,
-				45EFF1DD2FAE0F1C00BE59EB /* PassType.swift */,
 			);
 			path = Models;
 			sourceTree = "<group>";
@@ -81,11 +147,12 @@
 		4D031176F541A1659A77D1BD /* Renderer */ = {
 			isa = PBXGroup;
 			children = (
+				B8D94966374466B0A1841515 /* MetalToyKitTranspiler.h */,
 				1BCDB6CD26B9B21D5C76148E /* ShaderPreviewView.swift */,
 				818F831202C9CE3EDADBD2F8 /* ShaderRenderer.swift */,
-				MT0000020000000000000005 /* ShaderTranspiler.h */,
-				MT0000020000000000000004 /* ShaderTranspiler.mm */,
-				MT0000020000000000000002 /* SPIRVTranslator.swift */,
+				F6FEB18457CE669799FEEA14 /* ShaderTranspiler.h */,
+				CB418DCFB6D8BD3DDF84CEC4 /* ShaderTranspiler.mm */,
+				14BDBFF4350433CD89EB788E /* SPIRVTranslator.swift */,
 				3774E4C3F970AB90715118D8 /* Uniforms.swift */,
 			);
 			path = Renderer;
@@ -116,12 +183,53 @@
 			path = Files;
 			sourceTree = "<group>";
 		};
+		5B36B5C65227C05506619BF9 /* MetalToyKit */ = {
+			isa = PBXGroup;
+			children = (
+				6E439E7C2004E8A32E5289C5 /* ImagePassRenderer.swift */,
+				62D90DC15BDD118C065DE11C /* Info.plist */,
+				BB681A9BA16A3E00B1E34494 /* MetalToyKit.h */,
+				28B819BF2D0A6A0DF8E77B0F /* MetalToyView.swift */,
+			);
+			path = MetalToyKit;
+			sourceTree = "<group>";
+		};
+		79A2375C460D3D6B7E00E375 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E1C3AE05D2367014257906A9 /* README.md */,
+			);
+			path = Frameworks;
+			sourceTree = "<group>";
+		};
+		8743D4A45F7FE90843C0F292 /* MetalToyMobile */ = {
+			isa = PBXGroup;
+			children = (
+				E03C56DB74910A1243FA341C /* AppDelegate.swift */,
+				31CA3E96FAA79D031935B59A /* Assets.xcassets */,
+				5E7C07979F427DE169AC4764 /* DemoShaders.swift */,
+				876734D8DA3807AEB93D8FAF /* Info.plist */,
+				19D84D1A83B50AE1A2B3293D /* MetalToyViewController.swift */,
+			);
+			path = MetalToyMobile;
+			sourceTree = "<group>";
+		};
 		8A38A4FD034C7EDA4176C026 /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				41DB3166CA83B6D19E9DB062 /* MetalToy.app */,
+				46734A67769E8725C21C80F1 /* MetalToyKit.framework */,
+				9A026842E1D110D4CB867F0E /* MetalToyMobile.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		8F79C58275E6E8FF9306AE19 /* BuildSupport */ = {
+			isa = PBXGroup;
+			children = (
+				A0E449A8E72B567AE7383072 /* find_cmake.sh */,
+			);
+			path = BuildSupport;
 			sourceTree = "<group>";
 		};
 		9AD306845D8AF9B55EA2AA38 /* Diff */ = {
@@ -146,9 +254,8 @@
 		C4551BC2A9311ACA33815C9C /* MetalToy */ = {
 			isa = PBXGroup;
 			children = (
-				MT0000020000000000000006 /* MetalToy-Bridging-Header.h */,
-				533EAA84329388CE9BF73C40 /* Resources */,
 				53ED93FED8A04483C0CF0E2B /* Sources */,
+				533EAA84329388CE9BF73C40 /* Resources */,
 			);
 			path = MetalToy;
 			sourceTree = "<group>";
@@ -165,12 +272,25 @@
 		};
 /* End PBXGroup section */
 
+/* Begin PBXHeadersBuildPhase section */
+		238516A2797A41902D6A1910 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AC6EDC635B3781B83E865402 /* MetalToyKit.h in Headers */,
+				2465615876862B8D1970C39D /* MetalToyKitTranspiler.h in Headers */,
+				DF3308390AE49FFDE09B381B /* ShaderTranspiler.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
 /* Begin PBXNativeTarget section */
 		56E41ECE0ED8E1114DA00A3E /* MetalToy */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = D3F1DFEFE6B0D8D19BE1A107 /* Build configuration list for PBXNativeTarget "MetalToy" */;
 			buildPhases = (
-				MT0000030000000000000001 /* Check Transpiler Libraries */,
+				0238C34C1232189B45D91C29 /* Check Transpiler Libraries */,
 				78403AB064D4190560E63D53 /* Sources */,
 				E08028FB49552040AB618D8C /* Resources */,
 			);
@@ -184,6 +304,46 @@
 			productName = MetalToy;
 			productReference = 41DB3166CA83B6D19E9DB062 /* MetalToy.app */;
 			productType = "com.apple.product-type.application";
+		};
+		9027CFCE72441D862DA7A6D9 /* MetalToyMobile */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 02803494D903789CD11A82BB /* Build configuration list for PBXNativeTarget "MetalToyMobile" */;
+			buildPhases = (
+				E90B174B41E8D23FF7229178 /* Sources */,
+				84D4A4EEA585AD8A10BDEC18 /* Resources */,
+				A51395F3C305BB73EC03200A /* Frameworks */,
+				185F8C4585A7EAF81414A8E2 /* Embed Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F1B3346AACA21F1E34BA4790 /* PBXTargetDependency */,
+			);
+			name = MetalToyMobile;
+			packageProductDependencies = (
+			);
+			productName = MetalToyMobile;
+			productReference = 9A026842E1D110D4CB867F0E /* MetalToyMobile.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BA4F5F0FE1F73305983AE71D /* MetalToyKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 685D84AFD55BFCFE1664FCF7 /* Build configuration list for PBXNativeTarget "MetalToyKit" */;
+			buildPhases = (
+				8190D5FE22BFFCC7BDBAD503 /* Check iOS Transpiler Libraries */,
+				238516A2797A41902D6A1910 /* Headers */,
+				69DE90ECCFE9C2AD99F4BAB3 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MetalToyKit;
+			packageProductDependencies = (
+			);
+			productName = MetalToyKit;
+			productReference = 46734A67769E8725C21C80F1 /* MetalToyKit.framework */;
+			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
 
@@ -215,11 +375,21 @@
 			projectRoot = "";
 			targets = (
 				56E41ECE0ED8E1114DA00A3E /* MetalToy */,
+				BA4F5F0FE1F73305983AE71D /* MetalToyKit */,
+				9027CFCE72441D862DA7A6D9 /* MetalToyMobile */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		84D4A4EEA585AD8A10BDEC18 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				55677852D80320F8B256BEEC /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E08028FB49552040AB618D8C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -231,7 +401,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		MT0000030000000000000001 /* Check Transpiler Libraries */ = {
+		0238C34C1232189B45D91C29 /* Check Transpiler Libraries */ = {
 			isa = PBXShellScriptBuildPhase;
 			alwaysOutOfDate = 1;
 			buildActionMask = 2147483647;
@@ -248,11 +418,42 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "INSTALL=\"${SRCROOT}/build/install\"\nif [ ! -f \"${INSTALL}/lib/libglslang.a\" ]; then\n  echo \"error: Missing transpiler libs at ${INSTALL}\"\n  echo \"Run from MetalToy directory: make libs\"\n  exit 1\nfi\n";
+			shellScript = "set -e\ncd \"${SRCROOT}\"\n. \"${SRCROOT}/BuildSupport/find_cmake.sh\"\nINSTALL=\"${SRCROOT}/build/install\"\nif [ ! -f \"${INSTALL}/lib/libglslang.a\" ]; then\n  echo \"note: Missing transpiler libs — running make libs (cmake: ${CMAKE})\"\n  /usr/bin/make libs CMAKE=\"${CMAKE}\"\nfi\nif [ ! -f \"${INSTALL}/lib/libglslang.a\" ]; then\n  echo \"error: transpiler libs still missing at ${INSTALL}\"\n  exit 1\nfi\n";
+		};
+		8190D5FE22BFFCC7BDBAD503 /* Check iOS Transpiler Libraries */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Check iOS Transpiler Libraries";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\ncd \"${SRCROOT}\"\n# shellcheck source=BuildSupport/find_cmake.sh\n. \"${SRCROOT}/BuildSupport/find_cmake.sh\"\nneed_build=0\nfor INSTALL in build/install-ios build/install-iossim; do\n  if [ ! -f \"${INSTALL}/lib/libglslang.a\" ]; then\n    need_build=1\n    break\n  fi\ndone\nif [ \"${need_build}\" -eq 1 ]; then\n  echo \"note: Missing iOS transpiler libs — running make libs-ios (cmake: ${CMAKE})\"\n  /usr/bin/make libs-ios CMAKE=\"${CMAKE}\"\nfi\nif echo \"${PLATFORM_NAME}\" | grep -q simulator; then\n  INSTALL=\"${SRCROOT}/build/install-iossim\"\nelse\n  INSTALL=\"${SRCROOT}/build/install-ios\"\nfi\nif [ ! -f \"${INSTALL}/lib/libglslang.a\" ]; then\n  echo \"error: iOS transpiler libs still missing at ${INSTALL} after make libs-ios\"\n  exit 1\nfi\n";
 		};
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		69DE90ECCFE9C2AD99F4BAB3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0FA5E1A3E6569FFB000CC404 /* ImagePassRenderer.swift in Sources */,
+				CA8AAA5DB9A0A7D57DFD7A62 /* MetalToyView.swift in Sources */,
+				4DBA58C0E8B716D066A9FE8F /* SPIRVTranslator.swift in Sources */,
+				A0CDA9C351F1703CD1819530 /* ShaderTranspiler.mm in Sources */,
+				73C13560EE81D23B1831AA23 /* Uniforms.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		78403AB064D4190560E63D53 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -267,13 +468,13 @@
 				02816140F0F0AE3B229AE023 /* LineDiff.swift in Sources */,
 				4B84EEAB22504D8ECB501C37 /* LineNumberRuler.swift in Sources */,
 				0C271D25F6A688319302D622 /* MetalToyApp.swift in Sources */,
+				9FB81BCBBC362599F06390C8 /* PassType.swift in Sources */,
 				D2CBA72404120592FE402A8C /* PreviewPane.swift in Sources */,
+				41C13490207C2F2E281FCE7B /* SPIRVTranslator.swift in Sources */,
 				7726B9378AD708AE5C738FB3 /* ShaderDocument.swift in Sources */,
 				9A2C0FDC112988542B869A08 /* ShaderPreviewView.swift in Sources */,
 				B29810F0871B9D5163519BF2 /* ShaderRenderer.swift in Sources */,
-				45EFF1DE2FAE0F1C00BE59EB /* PassType.swift in Sources */,
-				MT0000010000000000000003 /* ShaderTranspiler.mm in Sources */,
-				MT0000010000000000000001 /* SPIRVTranslator.swift in Sources */,
+				DAC7DECCA344A56FA96D3B09 /* ShaderTranspiler.mm in Sources */,
 				02567091EAC005AC664FDF70 /* SidebarView.swift in Sources */,
 				080C567388625C331F632D03 /* TabBarView.swift in Sources */,
 				B7D47B0B8099CCC3D6B58D89 /* Uniforms.swift in Sources */,
@@ -281,9 +482,116 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E90B174B41E8D23FF7229178 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				68284F26940E90BEF53D38C2 /* AppDelegate.swift in Sources */,
+				086C4CB11E795403F778706A /* DemoShaders.swift in Sources */,
+				F93A184B937FBFB439AB1369 /* MetalToyViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		F1B3346AACA21F1E34BA4790 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BA4F5F0FE1F73305983AE71D /* MetalToyKit */;
+			targetProxy = 11C3C2942DF013D19DF99BBB /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		35F18447A1DEC290ECBEBE25 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UU52N52JLD;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MetalToyMobile/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aoshuang.MetalToyMobile;
+				PRODUCT_NAME = MetalToyMobile;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		366850F278BC70815BF71CA0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(TRANSPILER_INSTALL_IOS)/include",
+					"$(TRANSPILER_INSTALL_IOS)/include/glslang",
+					"$(TRANSPILER_INSTALL_IOS)/include/SPIRV",
+					"$(TRANSPILER_INSTALL_IOS)/include/spirv_cross",
+					"$(TRANSPILER_INSTALL_IOSSIM)/include",
+					"$(TRANSPILER_INSTALL_IOSSIM)/include/glslang",
+					"$(TRANSPILER_INSTALL_IOSSIM)/include/SPIRV",
+					"$(TRANSPILER_INSTALL_IOSSIM)/include/spirv_cross",
+					"$(SRCROOT)/MetalToy/Sources/Renderer",
+				);
+				INFOPLIST_FILE = MetalToyKit/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"LIBRARY_SEARCH_PATHS[sdk=iphoneos*]" = "$(TRANSPILER_INSTALL_IOS)/lib";
+				"LIBRARY_SEARCH_PATHS[sdk=iphonesimulator*]" = "$(TRANSPILER_INSTALL_IOSSIM)/lib";
+				MACH_O_TYPE = mh_dylib;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-lc++",
+					"-lglslang",
+					"-lglslang-default-resource-limits",
+					"-lspirv-cross-msl",
+					"-lspirv-cross-glsl",
+					"-lspirv-cross-core",
+					"-lSPIRV-Tools-opt",
+					"-lSPIRV-Tools",
+					"-lSPIRV",
+					"-lMachineIndependent",
+					"-lGenericCodeGen",
+					"-lOSDependent",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.metaltoy.kit;
+				PRODUCT_MODULE_NAME = MetalToyKit;
+				PRODUCT_NAME = MetalToyKit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
 		46C93C97BB80E3F5AEA5E01E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -296,10 +604,10 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				HEADER_SEARCH_PATHS = (
-					"$(SRCROOT)/build/install/include",
-					"$(SRCROOT)/build/install/include/glslang",
-					"$(SRCROOT)/build/install/include/SPIRV",
-					"$(SRCROOT)/build/install/include/spirv_cross",
+					"$(TRANSPILER_INSTALL_MAC)/include",
+					"$(TRANSPILER_INSTALL_MAC)/include/glslang",
+					"$(TRANSPILER_INSTALL_MAC)/include/SPIRV",
+					"$(TRANSPILER_INSTALL_MAC)/include/spirv_cross",
 					"$(SRCROOT)/MetalToy/Sources/Renderer",
 				);
 				INFOPLIST_FILE = MetalToy/Info.plist;
@@ -307,25 +615,86 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/build/install/lib";
+				LIBRARY_SEARCH_PATHS = "$(TRANSPILER_INSTALL_MAC)/lib";
 				OTHER_LDFLAGS = (
 					"-lc++",
-					"$(SRCROOT)/build/install/lib/libspirv-cross-msl.a",
-					"$(SRCROOT)/build/install/lib/libspirv-cross-glsl.a",
-					"$(SRCROOT)/build/install/lib/libspirv-cross-core.a",
-					"$(SRCROOT)/build/install/lib/libglslang.a",
-					"$(SRCROOT)/build/install/lib/libglslang-default-resource-limits.a",
-					"$(SRCROOT)/build/install/lib/libSPIRV-Tools-opt.a",
-					"$(SRCROOT)/build/install/lib/libSPIRV-Tools.a",
-					"$(SRCROOT)/build/install/lib/libSPIRV.a",
-					"$(SRCROOT)/build/install/lib/libMachineIndependent.a",
-					"$(SRCROOT)/build/install/lib/libGenericCodeGen.a",
-					"$(SRCROOT)/build/install/lib/libOSDependent.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libspirv-cross-msl.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libspirv-cross-glsl.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libspirv-cross-core.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libglslang.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libglslang-default-resource-limits.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libSPIRV-Tools-opt.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libSPIRV-Tools.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libSPIRV.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libMachineIndependent.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libGenericCodeGen.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libOSDependent.a",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.metaltoy.app;
 				PRODUCT_NAME = MetalToy;
 				SDKROOT = macosx;
 				SWIFT_OBJC_BRIDGING_HEADER = "MetalToy/MetalToy-Bridging-Header.h";
+			};
+			name = Debug;
+		};
+		6B99D66FBE70B359500F9059 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUILD_LIBRARY_FOR_DISTRIBUTION = NO;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++17";
+				CODE_SIGN_IDENTITY = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = NO;
+				HEADER_SEARCH_PATHS = (
+					"$(TRANSPILER_INSTALL_IOS)/include",
+					"$(TRANSPILER_INSTALL_IOS)/include/glslang",
+					"$(TRANSPILER_INSTALL_IOS)/include/SPIRV",
+					"$(TRANSPILER_INSTALL_IOS)/include/spirv_cross",
+					"$(TRANSPILER_INSTALL_IOSSIM)/include",
+					"$(TRANSPILER_INSTALL_IOSSIM)/include/glslang",
+					"$(TRANSPILER_INSTALL_IOSSIM)/include/SPIRV",
+					"$(TRANSPILER_INSTALL_IOSSIM)/include/spirv_cross",
+					"$(SRCROOT)/MetalToy/Sources/Renderer",
+				);
+				INFOPLIST_FILE = MetalToyKit/Info.plist;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				"LIBRARY_SEARCH_PATHS[sdk=iphoneos*]" = "$(TRANSPILER_INSTALL_IOS)/lib";
+				"LIBRARY_SEARCH_PATHS[sdk=iphonesimulator*]" = "$(TRANSPILER_INSTALL_IOSSIM)/lib";
+				MACH_O_TYPE = mh_dylib;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-lc++",
+					"-lglslang",
+					"-lglslang-default-resource-limits",
+					"-lspirv-cross-msl",
+					"-lspirv-cross-glsl",
+					"-lspirv-cross-core",
+					"-lSPIRV-Tools-opt",
+					"-lSPIRV-Tools",
+					"-lSPIRV",
+					"-lMachineIndependent",
+					"-lGenericCodeGen",
+					"-lOSDependent",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.metaltoy.kit;
+				PRODUCT_MODULE_NAME = MetalToyKit;
+				PRODUCT_NAME = MetalToyKit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = NO;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
 			};
 			name = Debug;
 		};
@@ -374,14 +743,45 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = macosx;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				SWIFT_OPTIMIZATION_LEVEL = "-O";
 				SWIFT_VERSION = 5.9;
+				TRANSPILER_INSTALL_IOS = "$(SRCROOT)/build/install-ios";
+				TRANSPILER_INSTALL_IOSSIM = "$(SRCROOT)/build/install-iossim";
+				TRANSPILER_INSTALL_MAC = "$(SRCROOT)/build/install";
+			};
+			name = Release;
+		};
+		B66F6D9E16C9801250A09A66 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UU52N52JLD;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MetalToyMobile/Info.plist;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.aoshuang.MetalToyMobile;
+				PRODUCT_NAME = MetalToyMobile;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -436,15 +836,18 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MACOSX_DEPLOYMENT_TARGET = 13.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = macosx;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.9;
+				TRANSPILER_INSTALL_IOS = "$(SRCROOT)/build/install-ios";
+				TRANSPILER_INSTALL_IOSSIM = "$(SRCROOT)/build/install-iossim";
+				TRANSPILER_INSTALL_MAC = "$(SRCROOT)/build/install";
 			};
 			name = Debug;
 		};
@@ -460,10 +863,10 @@
 				DEVELOPMENT_TEAM = "";
 				ENABLE_HARDENED_RUNTIME = YES;
 				HEADER_SEARCH_PATHS = (
-					"$(SRCROOT)/build/install/include",
-					"$(SRCROOT)/build/install/include/glslang",
-					"$(SRCROOT)/build/install/include/SPIRV",
-					"$(SRCROOT)/build/install/include/spirv_cross",
+					"$(TRANSPILER_INSTALL_MAC)/include",
+					"$(TRANSPILER_INSTALL_MAC)/include/glslang",
+					"$(TRANSPILER_INSTALL_MAC)/include/SPIRV",
+					"$(TRANSPILER_INSTALL_MAC)/include/spirv_cross",
 					"$(SRCROOT)/MetalToy/Sources/Renderer",
 				);
 				INFOPLIST_FILE = MetalToy/Info.plist;
@@ -471,20 +874,20 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
-				LIBRARY_SEARCH_PATHS = "$(SRCROOT)/build/install/lib";
+				LIBRARY_SEARCH_PATHS = "$(TRANSPILER_INSTALL_MAC)/lib";
 				OTHER_LDFLAGS = (
 					"-lc++",
-					"$(SRCROOT)/build/install/lib/libspirv-cross-msl.a",
-					"$(SRCROOT)/build/install/lib/libspirv-cross-glsl.a",
-					"$(SRCROOT)/build/install/lib/libspirv-cross-core.a",
-					"$(SRCROOT)/build/install/lib/libglslang.a",
-					"$(SRCROOT)/build/install/lib/libglslang-default-resource-limits.a",
-					"$(SRCROOT)/build/install/lib/libSPIRV-Tools-opt.a",
-					"$(SRCROOT)/build/install/lib/libSPIRV-Tools.a",
-					"$(SRCROOT)/build/install/lib/libSPIRV.a",
-					"$(SRCROOT)/build/install/lib/libMachineIndependent.a",
-					"$(SRCROOT)/build/install/lib/libGenericCodeGen.a",
-					"$(SRCROOT)/build/install/lib/libOSDependent.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libspirv-cross-msl.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libspirv-cross-glsl.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libspirv-cross-core.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libglslang.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libglslang-default-resource-limits.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libSPIRV-Tools-opt.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libSPIRV-Tools.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libSPIRV.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libMachineIndependent.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libGenericCodeGen.a",
+					"$(TRANSPILER_INSTALL_MAC)/lib/libOSDependent.a",
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.metaltoy.app;
 				PRODUCT_NAME = MetalToy;
@@ -496,11 +899,29 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		02803494D903789CD11A82BB /* Build configuration list for PBXNativeTarget "MetalToyMobile" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				35F18447A1DEC290ECBEBE25 /* Debug */,
+				B66F6D9E16C9801250A09A66 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		189693FB9423FFE062C6BDF6 /* Build configuration list for PBXProject "MetalToy" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				BC513CB22D7808451642DC24 /* Debug */,
 				6FC7F2F9D56A521B309759B0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		685D84AFD55BFCFE1664FCF7 /* Build configuration list for PBXNativeTarget "MetalToyKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6B99D66FBE70B359500F9059 /* Debug */,
+				366850F278BC70815BF71CA0 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

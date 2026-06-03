@@ -50,11 +50,49 @@ brew install xcodegen cmake   # one-time setup
 cd MetalToy
 git submodule update --init --recursive
 make libs                     # builds glslang + SPIRV-Cross (first run takes a few minutes)
-xcodegen generate             # optional, if you use XcodeGen
+xcodegen generate
 open MetalToy.xcodeproj
 ```
 
 Then ⌘R in Xcode.
+
+### MetalToyKit (iOS dynamic framework)
+
+`MetalToyKit.framework` is a **dynamic** iOS framework: glslang and SPIRV-Cross are linked into the framework binary so host apps do not need to link those libraries again (avoids duplicate-symbol issues if your app already uses them statically).
+
+Public API (Swift): `MetalToyView` — single Image-pass Shadertoy GLSL.
+
+```swift
+import MetalToyKit
+
+let view = MetalToyView(frame: bounds, glslSource: myImagePassGLSL)
+view.start()   // resume display-linked rendering
+view.pause()   // freeze iTime
+view.stop()    // pause and reset iTime to 0
+```
+
+Build the framework (device or simulator):
+
+```bash
+xcodegen generate   # after editing project.yml
+open MetalToy.xcodeproj
+# Scheme MetalToyKit → Build (or Archive)
+# First build runs `make libs-ios` automatically if vendor libs are missing
+```
+
+Project navigator includes **Products** (`.app` / `.framework` outputs) and **Frameworks** (readme for transpiler libs). Static libraries under `build/install-*` are linked via build settings, not as a `Frameworks` group—add `build/install-ios/lib` to `fileGroups` in `project.yml` after `make libs-ios` if you want them visible.
+
+Integrate: add `MetalToyKit.framework` to the host app (**Embed & Sign**), `import MetalToyKit`, use `MetalToyView`. Do not link `libglslang` / SPIRV-Cross in the host target.
+
+### MetalToyMobile (iOS demo)
+
+UIKit demo that embeds `MetalToyKit`. Edit the sample shader in `MetalToyMobile/DemoShaders.swift`.
+
+```bash
+xcodegen generate
+open MetalToy.xcodeproj
+# Scheme MetalToyMobile → run on simulator/device (iOS 15+)
+```
 
 ---
 

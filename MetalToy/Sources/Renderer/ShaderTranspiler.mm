@@ -1,4 +1,6 @@
 #import "ShaderTranspiler.h"
+#import "MetalToyKitTranspiler.h"
+#include <stdlib.h>
 #include <TargetConditionals.h>
 #include <glslang/Public/ShaderLang.h>
 #include <glslang/Public/ResourceLimits.h>
@@ -248,3 +250,25 @@ static bool glslangInitialized = false;
 }
 
 @end
+
+extern "C" const char *metaltoy_kit_compile_shadertoy_to_msl(const char *glsl, char **errorOut) {
+    if (!glsl) {
+        if (errorOut) {
+            *errorOut = strdup("GLSL source is null.");
+        }
+        return nullptr;
+    }
+    NSString *source = [NSString stringWithUTF8String:glsl];
+    NSString *errorString = nil;
+    NSString *msl = [ShaderTranspiler compileShadertoyToMSL:source error:&errorString];
+    if (errorOut) {
+        *errorOut = errorString ? strdup(errorString.UTF8String) : nullptr;
+    }
+    return msl ? strdup(msl.UTF8String) : nullptr;
+}
+
+extern "C" void metaltoy_kit_free_cstring(char *string) {
+    if (string) {
+        free(string);
+    }
+}
